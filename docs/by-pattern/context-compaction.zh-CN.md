@@ -128,11 +128,11 @@ _判断哪些工具调用和结果仍然相关，从而丢弃过期上下文。_
 - **[cairn-jev-lab](https://github.com/Cairn-ink/cairn-jev-lab)** — 测试你的 AI 应该记住什么：实验性的、感知来源的记忆准入评估器。 <sub>(项目自述)</sub> <sub>(机翻)</sub>
   <sub>`开源项目` · cairn-ink · `JS` · 调用点 [`src/jev.mjs`](https://github.com/Cairn-ink/cairn-jev-lab/blob/HEAD/src/jev.mjs)，2026-09-22 阅读</sub>
 
-- **[claude-jev-advisor](https://github.com/delt96/claude-jev-advisor)** — 一组向 Jev 提是非题的 Claude Code 钩子：一个在对话很长且工作告一段落时，于回合结束建议 /compact 或 /clear；另一个在命令将删除无法恢复的真实文件之前先询问。 <sub>(模型撰写)</sub> <sub>(机翻)</sub>
-  <sub>`插件` · delt96 · `TS` · `noul` · 调用点 [`src/jev.ts`](https://github.com/delt96/claude-jev-advisor/blob/HEAD/src/jev.ts)，2026-12-23 模型阅读</sub>
+- **[claude-jev-advisor](https://github.com/delt96/jev-advisor)** — 一组向 Jev 提是非题的 Claude Code 钩子：一个在对话很长且工作告一段落时，于回合结束建议 /compact 或 /clear；另一个在命令将删除无法恢复的真实文件之前先询问。 <sub>(模型撰写)</sub> <sub>(机翻)</sub>
+  <sub>`插件` · delt96 · `TS` · `noul` · 调用点 [`src/jev.ts`](https://github.com/delt96/jev-advisor/blob/HEAD/src/jev.ts)，2026-12-23 模型阅读</sub>
 
-- **[Codex Decision](https://github.com/philippelhaus/codex-decision)** — 面向 Codex 的 VS Code 扩展：对长工具输出的每一行用一个 noul 问决策模型，这一行是否包含任务需要的发现，然后缩短输出并链接到原文。它的 MCP 工具还会给上下文候选打分、给测试失败分类、核对完成声明。 <sub>(模型撰写)</sub> <sub>(机翻)</sub>
-  <sub>`插件` · philippelhaus · `Rs` · `noul` · `score` · `choice` · 调用点 [`rust/decision/src/provider.rs`](https://github.com/philippelhaus/codex-decision/blob/HEAD/rust/decision/src/provider.rs)，2026-11-21 模型阅读</sub>
+- **[Codex Decision](https://github.com/elhaus-tools/Codex-Decision)** — 面向 Codex 的 VS Code 扩展：对长工具输出的每一行用一个 noul 问决策模型，这一行是否包含任务需要的发现，然后缩短输出并链接到原文。它的 MCP 工具还会给上下文候选打分、给测试失败分类、核对完成声明。 <sub>(模型撰写)</sub> <sub>(机翻)</sub>
+  <sub>`插件` · philippelhaus · `Rs` · `noul` · `score` · `choice` · 调用点 [`rust/decision/src/provider.rs`](https://github.com/elhaus-tools/Codex-Decision/blob/HEAD/rust/decision/src/provider.rs)，2026-11-21 模型阅读</sub>
 
 - **[Codex Jev](https://github.com/Hyper-AI-Lab/codex-jev)** — 一个面向 Codex 的检索层（MCP 服务器）：先在本地找出候选的代码、测试、配置和日志片段，再可以就每个片段问 Jev 一个 noul（它是否是该查询的有用证据），并就每条给定要求各问一个，最后按相关性和覆盖面返回一组有上限、标明出处的证据。 <sub>(模型撰写)</sub> <sub>(机翻)</sub>
   <sub>`插件` · Hyper-AI-Lab · `JS` · `noul` · 调用点 [`src/investigator.mjs`](https://github.com/Hyper-AI-Lab/codex-jev/blob/HEAD/src/investigator.mjs)，2026-11-24 模型阅读</sub>

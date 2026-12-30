@@ -712,7 +712,7 @@
 
   **注意:** `无许可证`
 
-- **[what-is-jev](https://github.com/g0runmezadam/what-is-jev)**<br>
+- **[what-is-jev](https://github.com/tunahanshn09/what-is-jev)**<br>
   关于 TypeSafe AI Jev（System One）的独立、有来源的研究，包含对 947 个公开仓库的评分。 <sub>(项目自述)</sub> <sub>(机翻)</sub><br>
   <sub>`基准测试` · g0runmezadam · `Py`</sub>
 
